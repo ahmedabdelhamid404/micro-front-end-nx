@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "namedInputs": {
+    "default": [
+      "{projectRoot}/**/*",
+      "sharedGlobals"
+    ],
+    "production": [
+      "default"
+    ],
+    "sharedGlobals": [
+      "{workspaceRoot}/bitbucket-pipelines.yml"
+    ]
+  },
+  "nxCloudId": "68b59c8f05225a1a8dbf3322",
+  "defaultBase": "origin/main"
+}
