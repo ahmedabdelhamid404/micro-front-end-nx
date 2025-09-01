@@ -1,0 +1,19 @@
+.wrapper {
+  min-height: calc(100vh - 7.4375rem);
+  background-color: #111827;
+  padding-block: 2rem;
+  padding-inline: 1.5rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  .item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 calc(25% - 1rem);
+  }
+}

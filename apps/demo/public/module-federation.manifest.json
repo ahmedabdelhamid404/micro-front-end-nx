@@ -1,0 +1,4 @@
+{
+  "login": "http://localhost:5000",
+  "products": "http://localhost:5001"
+}

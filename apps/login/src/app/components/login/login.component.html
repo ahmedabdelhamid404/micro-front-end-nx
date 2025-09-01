@@ -1,0 +1,30 @@
+<section class="wrapper">
+  <form [formGroup]="form" (ngSubmit)="handleSubmit()">
+    <h6>Welcome Back!</h6>
+    <p>Sign in to continue to your account</p>
+
+    <div class="entry">
+      <label for="userName">Username</label>
+      <input
+        formControlName="userName"
+        class="input"
+        type="text"
+        id="userName"
+      />
+    </div>
+
+    <div class="entry">
+      <label for="password"> Password </label>
+      <input
+        formControlName="password"
+        class="input"
+        type="password"
+        id="password"
+      />
+    </div>
+
+    <button type="submit">Sign in</button>
+
+    <p>Not a member?<span>Sign up now</span></p>
+  </form>
+</section>
